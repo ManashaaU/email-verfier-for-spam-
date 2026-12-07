@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MailGuard | Email Security</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🛡️ MailGuard</h2>
+        <span>Email Intelligence Platform</span>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Protect Your Inbox.</h1>
+            <p>Analyze emails using machine learning and identify potential spam.</p>
+        </section>
+
+        <section class="analyzer">
+            <h2>Email Analyzer</h2>
+            <p>Paste your email content below.</p>
+
+            <textarea id="emailInput"
+                placeholder="Paste your email content here..."></textarea>
+
+            <button id="classifyBtn" onclick="classifyEmail()">
+                Analyze Email
+            </button>
+
+            <div id="result" class="result hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        MailGuard | Machine Learning Email Classification
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
